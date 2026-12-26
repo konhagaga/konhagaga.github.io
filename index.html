@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>包子｜1 分鐘看懂一件錢的大事</title>
+<meta name="description" content="包子 @bun0x444：川普、黃仁勳、華爾街真的發生過的事，每一件都附原始文件和白話。加 LINE 免費領交易工具包＋技術分析講義。">
+<meta name="theme-color" content="#0a0203">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://konhagaga.github.io/">
+<meta property="og:title" content="包子｜1 分鐘看懂一件錢的大事">
+<meta property="og:description" content="川普、黃仁勳、華爾街真的發生過的事，每一件都附原始文件和白話。">
+<meta property="og:image" content="https://konhagaga.github.io/assets/og.jpg?v=12261625">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/avatar.webp?v=12261625" type="image/webp">
+<link rel="apple-touch-icon" href="assets/avatar.webp?v=12261625">
+<style>
+/* 12-26：照玉米官網的框架（首屏講清楚給什麼 → 剛看完影片 → 加 LINE 領兩份 → 全部影片 → 連結打不開），換成包子的紅黑。
+   使用者退掉塗黑版：「感覺是來解謎的 … 點進來不知道要幹嘛」「我們還是要轉化」→ 不塗黑、不倒數，每一區只叫人做一件事。
+   規矩同玉米：按鈕不放循環動畫、不用毛玻璃。 */
+:root{--bg:#0a0203;--card:#1a0508;--red:#c1121f;--hot:#ff5a5f;--cream:#f6eadb;--tx:#fff6f2;--mut:#cfb3b0;--green:#06c755;
+ --font:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;--ser:"Noto Serif TC","PMingLiU",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);color-scheme:dark;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:400 16px/1.55 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%}button{font:inherit;color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.inapp{background:#2a070b;color:#f0d9d4;font-size:14px;line-height:1.5;padding:9px 14px;text-align:center}
+.inapp a{color:#fff;font-weight:700;padding:0 4px;text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+.hero{position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:80svh;min-height:640px;max-height:860px;overflow:hidden;isolation:isolate}
+.hero .who{position:absolute;z-index:-2;top:0;left:50%;width:max(112vw,436px);max-width:none;height:auto;transform:translateX(-50.5%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,2,3,.45) 0,transparent 14%,transparent 36%,rgba(10,2,3,.82) 55%,var(--bg) 66%)}
+.top{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:10px;padding:max(14px,env(safe-area-inset-top)) 16px 0;font-size:14px}
+.top img{width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,90,95,.8)}
+.top span{text-shadow:0 1px 6px #000}
+.htxt{padding:0 18px 30px}
+.h1row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+h1{font:900 72px/1 var(--ser);letter-spacing:.02em;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.cap{font-size:12.5px;line-height:1.55;text-align:right;color:#f1d9d2;padding-bottom:6px}
+.tagline{margin-top:12px;padding-top:11px;border-top:1px solid rgba(255,120,120,.45);font-size:22px;line-height:1.3;font-weight:800;color:var(--hot)}
+.promise{margin-top:4px;font-size:15px;line-height:1.55;color:#f3e4de}
+.promise b{color:#fff}
+.oa{display:flex;align-items:center;gap:12px;margin-top:14px;padding:11px 14px 11px 11px;border-radius:16px;color:#fff;background:linear-gradient(180deg,#12c95f,#04a045)}
+.oa:active,.btn:active,.socials a:active{transform:scale(.98)}
+.oa-ico{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#fff}
+.oa-ico svg{width:31px;height:31px;fill:var(--green)}
+.oa b{display:block;font-size:20px;line-height:1.2;font-weight:800}
+.oa small{display:block;font-size:14px;line-height:1.35;margin-top:2px;font-weight:600}
+.oa-go{margin-left:auto;flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.2)}
+.oa-go svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.socials{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:10px}
+.socials a{display:flex;align-items:center;justify-content:center;gap:7px;height:46px;border-radius:12px;background:#22080c;border:1px solid #5b1a20;font-size:14px;font-weight:700}
+.socials svg{width:20px;height:20px;flex:none}
+
+section{padding-top:54px}
+h2{font-size:clamp(24px,6.2vw,34px);line-height:1.28;font-weight:800;text-wrap:balance}
+.sub{margin:4px 0 16px;color:var(--mut);font-size:15px}
+.sub b{color:#fff}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:9px 14px;border-radius:12px;font-weight:700;font-size:15px;line-height:1.25;text-align:center;border:1px solid transparent;cursor:pointer}
+.go{background:var(--red);color:#fff}.ghost{background:transparent;border-color:#7a2a30;color:#ffd9d5}
+@media(hover:hover){.go:hover{background:#d91c2a}.ghost:hover{border-color:#ff8a8d}}
+
+.rows{list-style:none;display:grid;gap:10px}
+.row{display:flex;align-items:center;gap:12px;padding:10px;border-radius:14px;background:var(--card)}
+.row img{width:64px;height:86px;object-fit:cover;object-position:50% 40%;border-radius:8px;flex:none}
+.row div{flex:1;min-width:0}
+.kw{display:inline-block;font-size:13px;line-height:1.6;font-weight:700;color:var(--hot)}
+.row strong{display:block;font-size:16px;line-height:1.4}
+.row .btn{flex:none}
+
+/* 加 LINE：大字＋她本人，這一區只叫人做一件事 */
+.lineb{position:relative;margin-top:56px;padding:34px 18px 22px;border-radius:22px;background:var(--red);overflow:hidden;isolation:isolate}
+.lineb .fig{position:absolute;z-index:-1;right:-44px;top:14px;width:236px;height:auto;max-width:none;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 98%);mask-image:linear-gradient(180deg,#000 72%,transparent 98%)}
+.lineb h2{font:900 clamp(36px,10.4vw,60px)/1.12 var(--ser)}
+.lineb .sub{color:#ffe3df;max-width:8.2em;margin:10px 0 0;font-size:16px;min-height:92px}
+.tiers{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tier{padding:14px 13px;border-radius:14px;background:var(--cream);color:#2a0709}
+.tier em{font-style:normal;font-size:13px;font-weight:800;color:var(--red)}
+.tier strong{display:block;font-size:18px;line-height:1.3;margin-top:3px}
+.tier span{display:block;font-size:14px;line-height:1.5;margin-top:4px;color:#5d3a37}
+.how{list-style:none;counter-reset:s;display:grid;gap:7px;margin:16px 0;font-size:16px;font-weight:700}
+.how li{counter-increment:s;display:flex;gap:10px;align-items:center}
+.how li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--red);font-size:15px;font-weight:900}
+.big-line{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;border-radius:14px;background:linear-gradient(180deg,#12c95f,#04a045);color:#fff;font-size:20px;font-weight:800}
+.big-line svg{width:26px;height:26px;fill:#fff}
+.idrow{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:11px;font-size:14px;color:#ffe3df}
+.idrow button{min-height:36px;padding:4px 13px;border-radius:9px;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;font-weight:700;cursor:pointer}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none}
+.ep{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--card)}
+.ep>img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.ep .b{padding:10px 12px 12px;display:flex;flex-direction:column;flex:1}
+.ep strong{font-size:16px;line-height:1.4;margin:2px 0 4px}
+.ep p{font-size:14px;line-height:1.5;color:var(--mut);margin-bottom:10px}
+.ep .btn{margin-top:auto}.ep .btn+.btn{margin-top:8px}
+
+.help{padding:22px 18px;border-radius:18px;background:var(--card)}
+.help ol{padding-left:22px;display:grid;gap:6px;margin:10px 0 14px}
+.help code{display:block;padding:10px 12px;border-radius:10px;background:#0a0203;font:13px/1.5 ui-monospace,Consolas,monospace;word-break:break-all;user-select:all;margin-bottom:10px}
+.help .btn{width:100%}
+footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;line-height:1.7;color:#b99d9a}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);opacity:0;pointer-events:none;padding:10px 18px;border-radius:999px;background:#fff;color:#111;font-weight:800;font-size:14px;transition:opacity .25s,transform .25s;z-index:9}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:350px){h1{font-size:60px}.oa b{font-size:18px}.tagline{font-size:20px}}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr);gap:18px}.rows{grid-template-columns:repeat(3,1fr)}.row{align-items:stretch;flex-wrap:wrap}.row .btn{width:100%}}
+@media(min-width:900px){
+ .hero{height:min(92vh,800px);justify-content:center;max-height:none}
+ .hero .who{left:auto;right:max(0px,calc(50% - 620px));width:auto;height:100%;transform:none}
+ .hero::after{background:linear-gradient(90deg,var(--bg) calc(100% - max(0px,50% - 620px) - min(92vh,800px)),transparent calc(100% - max(0px,50% - 620px) - min(56vh,480px))),linear-gradient(180deg,transparent 74%,var(--bg) 99%)}
+ .htxt{width:100%;max-width:1080px;margin:0 auto}.htxt>*{max-width:480px}
+ h1{font-size:132px}.cap{padding-bottom:14px;font-size:14px}.tagline{font-size:30px}.promise{font-size:17px}
+ .top{max-width:1080px;margin:0 auto;padding:26px 18px 0}
+ .lineb{padding:52px 48px 40px}.lineb .fig{width:470px;right:0;top:auto;bottom:0}.lineb .sub{margin-bottom:26px;max-width:none;min-height:0}.lineb>*:not(.fig){max-width:560px}
+ .help{max-width:640px}section{padding-top:84px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@900&text=%E5%8C%85%E5%AD%90%E5%8A%A0%E5%85%8D%E8%B2%BB%E9%A0%98LINE%20&display=swap">
+</head>
+<body>
+<div class="inapp" id="inapp" hidden>在 IG 裡點連結沒反應？按右上角「⋯」用瀏覽器開。<a href="#help">怎麼做</a></div>
+<header class="hero">
+ <img class="who" src="assets/baozi.webp?v=12261625" alt="包子" width="1254" height="1254" fetchpriority="high">
+ <div class="top"><img src="assets/avatar.webp?v=12261625" width="36" height="36" alt=""><span>@bun0x444</span></div>
+ <div class="htxt">
+  <div class="h1row"><h1>包子</h1><p class="cap">華爾街黑歷史<br>每天下午 5 點</p></div>
+  <p class="tagline">1 分鐘看懂一件錢的大事</p>
+  <p class="promise">川普、黃仁勳、華爾街，真的發生過的事<br>每一件都附<b>原始文件＋白話</b>，不賣課、不報明牌</p>
+  <a class="oa" href="https://line.me/R/ti/p/@662vkzls" target="_blank" rel="noopener" data-line="ti/p/@662vkzls">
+   <span class="oa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6c1.4-1.6 2-3.2 2-4.8C22 6.6 17.5 3 12 3z"/></svg></span>
+   <span><b>加 LINE 免費領</b><small>交易工具包＋技術分析講義</small></span>
+   <span class="oa-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+  <nav class="socials" aria-label="追蹤包子">
+   <a href="https://www.instagram.com/bun0x444/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.200" fill="none" stroke="currentColor" stroke-width="2.200"/><circle cx="17.400" cy="6.600" r="1.300" fill="currentColor"/></svg>IG</a>
+   <a href="https://www.tiktok.com/@bun991122" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.500 3.500v11.200a3.600 3.600 0 1 1-3.600-3.600" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"/><path d="M13.500 3.600c.5 2.500 2.300 4.200 5 4.500" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"/></svg>TikTok</a>
+   <a href="https://www.youtube.com/channel/UC0OEntzfr0v2LAlqqUik-ow" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.500" y="5" width="21" height="14" rx="4.500" fill="currentColor"/><path d="M10 9.200v5.600l4.900-2.800z" fill="#22080c"/></svg>YouTube</a>
+  </nav>
+ </div>
+</header>
+
+<div class="wrap"><main>
+<section id="new" aria-labelledby="new-h" style="padding-top:26px">
+ <h2 id="new-h"></h2><p class="sub" id="new-s"></p>
+ <ul class="rows" id="newest"></ul>
+</section>
+
+<section class="lineb" id="line" aria-labelledby="line-h">
+ <img class="fig" src="assets/fig.webp?v=12261625" alt="" width="560" height="553" loading="lazy">
+ <h2 id="line-h">加 LINE<br>免費領</h2>
+ <p class="sub">想自己看盤，從這兩份開始。</p>
+ <div class="tiers">
+  <div class="tier"><em>第 1 份</em><strong>免費交易工具包</strong><span>看盤、選股、查資料的免費工具，每個都附中文教學</span></div>
+  <div class="tier"><em>第 2 份</em><strong>技術分析講義</strong><span>小白到高階四本，一次給齊</span></div>
+ </div>
+ <ol class="how"><li>按下面加好友</li><li>傳「工具包」三個字</li><li>兩份一起收到</li></ol>
+ <a class="big-line" href="https://line.me/R/ti/p/@662vkzls" target="_blank" rel="noopener" data-line="ti/p/@662vkzls"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6c1.4-1.6 2-3.2 2-4.8C22 6.6 17.5 3 12 3z"/></svg>加 LINE 免費領</a>
+ <p class="idrow">打不開？在 LINE 搜尋 ID <b>@662vkzls</b><button type="button" data-copy="@662vkzls">複製 ID</button></p>
+ <p class="idrow" style="margin-top:4px">LINE 上的名字是「玉米」，工具包是他整理的</p>
+</section>
+
+<section id="all" aria-labelledby="all-h">
+ <h2 id="all-h"></h2><p class="sub" id="all-s"></p>
+ <ul class="grid" id="grid"></ul>
+  <a class="oa" style="margin-top:22px" href="https://line.me/R/ti/p/@662vkzls" target="_blank" rel="noopener" data-line="ti/p/@662vkzls">
+   <span class="oa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6c1.4-1.6 2-3.2 2-4.8C22 6.6 17.5 3 12 3z"/></svg></span>
+   <span><b>加 LINE 免費領</b><small>交易工具包＋技術分析講義</small></span>
+   <span class="oa-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+</section>
+
+<section id="help" aria-labelledby="help-h">
+ <div class="help"><h2 id="help-h">連結打不開？</h2>
+ <ol><li>在 IG 裡打開這頁時，點右上角的 <b>⋯</b></li><li>選<b>「在外部瀏覽器開啟」</b></li><li>還是不行，複製下面的網址，貼到 Safari 或 Chrome</li></ol>
+ <code>https://konhagaga.github.io/</code><button class="btn go" type="button" data-copy="https://konhagaga.github.io/">複製這一頁的網址</button></div>
+</section>
+</main>
+<footer><p>只講發生過的事，不是投資建議。影片旁白為 AI 配音，人物的聲音是公開的原音。</p>
+<p>文件是政府、公司自己公開的原件，和當年的報紙，2026 年 12 月 26 日打開確認過。照片來源：白宮、美國參議院、美國國會圖書館（Carol M. Highsmith）、美國國家檔案館、維基共享資源（玄史生，CC0；李佛摩，約 1923 年）；只調了顏色和裁切，路人的臉有遮。</p></footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite">已複製</div>
+<script>
+(function(){
+var FAKE=null;
+var DATA=[{"n": 1, "at": "2026-12-28T17:00:00+08:00", "t": "40 美元的股票，只剩 1 美分", "zh": "他自己寫的信：價格一靠近，我的單子就自動取消。", "where": "司法部訴狀，第 9 頁", "kw": "閃崩", "url": "https://www.justice.gov/sites/default/files/opa/press-releases/attachments/2015/04/21/sarao_criminal_complaint.pdf#page=9", "reel": ""}, {"n": 2, "at": "2026-12-29T17:00:00+08:00", "t": "川普要抽 20%，黃仁勳殺價", "zh": "賣中國的 H200，我們不出貨了。", "where": "輝達季報，第 31 頁", "kw": "殺價", "url": "https://s201.q4cdn.com/141608511/files/content_files/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf#page=31", "reel": ""}, {"n": 3, "at": "2026-12-30T17:00:00+08:00", "t": "川普早上發文，下午噴 12%", "zh": "早上 9 點 37 分，川普發文：現在是買進的好時機。", "where": "美國國會紀錄，第 41 頁", "kw": "關稅", "url": "https://www.govinfo.gov/content/pkg/CREC-2025-04-10/pdf/CREC-2025-04-10.pdf#page=41", "reel": ""}, {"n": 4, "at": "2026-12-31T17:00:00+08:00", "t": "黃仁勳辭職，11 天又回來", "zh": "董事會考慮到他不夠坦白，接受了他的辭職。", "where": "輝達季報，第 32 頁", "kw": "辭職", "url": "https://s201.q4cdn.com/141608511/files/content_files/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf#page=32", "reel": ""}, {"n": 5, "at": "2027-01-01T17:00:00+08:00", "t": "川普跟台積電，差了 1,000 億", "zh": "美國政府 7 月自己寫的是 2,650 億美元。", "where": "美國政府公告，找 $265 billion", "kw": "台積", "url": "https://www.nist.gov/news-events/news/2026/07/trump-administration-secures-additional-100-billion-us-semiconductor", "reel": ""}, {"n": 6, "at": "2027-01-02T17:00:00+08:00", "t": "李佛摩說不是我，7 天後崩盤", "zh": "外面傳我帶頭放空，完全沒有這回事。", "where": "紐約時報，1929 年 10 月 22 日", "kw": "李佛摩", "url": "https://archive.org/details/sim_new-york-times_1929-10-22_79_26204/page/n23/mode/1up", "reel": ""}, {"n": 7, "at": "2027-01-03T17:00:00+08:00", "t": "全美國的銀行，同一天關門", "zh": "停業期間，任何銀行都不可以付出存款。", "where": "總統公告，第 1690 頁", "kw": "關門", "url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1689-2.pdf#page=2", "reel": ""}, {"n": 8, "at": "2027-01-04T17:00:00+08:00", "t": "好市多，只賺你 2 塊", "zh": "會員費，一年收 59 億美元。", "where": "好市多年報，第 44 頁", "kw": "好市多", "url": "https://s201.q4cdn.com/287523651/files/doc_financials/2026/ar/COST-2026-Annual-Report-Final.pdf#page=44", "reel": ""}, {"n": 9, "at": "2027-01-05T17:00:00+08:00", "t": "超支就開除，鮑爾就在旁邊", "zh": "沒有發現需要移送的犯罪，但工程管理有缺失。", "where": "聯準會監察長報告，第 4 頁", "kw": "開除", "url": "https://oig.federalreserve.gov/reports/board-eccles-1951-renovation-construction-costs-sep2026.pdf#page=4", "reel": ""}, {"n": 10, "at": "2027-01-06T17:00:00+08:00", "t": "有人替你付了 55 美元", "zh": "我們的收入，幾乎全部來自廣告。", "where": "Meta 年報，第 72 頁", "kw": "廣告", "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2024/ar/Meta-12-31-2024-10K-ARS.pdf#page=72", "reel": ""}, {"n": 11, "at": "2027-01-07T17:00:00+08:00", "t": "庫克送川普 24K 金底座", "zh": "某些先進晶片，立刻課 25%。", "where": "白宮公告，找 25 percent", "kw": "庫克", "url": "https://www.whitehouse.gov/presidential-actions/2026/01/adjusting-imports-of-semiconductors-semiconductor-manufacturing-equipment-and-their-derivative-products-into-the-united-states/", "reel": ""}, {"n": 12, "at": "2027-01-08T17:00:00+08:00", "t": "沒喝到的咖啡，2.2 億美元", "zh": "估計不會有人來用的儲值，算進營收。", "where": "星巴克年報，第 62 頁", "kw": "咖啡", "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000829224/ae476d80-c53e-4176-b4e8-581868aa92fe.pdf#page=62", "reel": ""}], t=FAKE?Date.parse(FAKE):Date.now(), $=function(i){return document.getElementById(i)};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+var day=function(a){var d=new Date(Date.parse(a)+288e5);return (d.getUTCMonth()+1)+"/"+d.getUTCDate()};
+var IG="https://www.instagram.com/bun0x444/", out=' target="_blank" rel="noopener"';
+var open=DATA.filter(function(d){return Date.parse(d.at)<=t}).reverse(), soon=DATA.filter(function(d){return Date.parse(d.at)>t});
+var img=function(d){return "assets/c"+("0"+d.n).slice(-2)+".webp?v=12261625"};
+if(open.length){
+ $("new-h").textContent="剛看完影片？文件在這"; $("new-s").textContent="最新的 "+Math.min(3,open.length)+" 支，按「看文件」就會打開原件。";
+ $("newest").innerHTML=open.slice(0,3).map(function(d){return '<li class="row"><img src="'+img(d)+'" alt="" width="64" height="86"><div><span class="kw">'+esc(d.kw)+'</span><strong>'+esc(d.t)+'</strong></div><a class="btn go" href="'+esc(d.url)+'"'+out+'>看文件</a></li>'}).join("");
+}else{
+ $("new-h").textContent=day(soon[0].at)+" 下午 5 點開始"; $("new-s").textContent="每天一件，先追蹤才不會漏掉。";
+ $("newest").innerHTML=soon.slice(0,3).map(function(d){return '<li class="row"><img src="'+img(d)+'" alt="" width="64" height="86"><div><span class="kw">'+day(d.at)+'</span><strong>'+esc(d.t)+'</strong></div><a class="btn go" href="'+IG+'"'+out+'>追蹤</a></li>'}).join("");
+}
+var a=open.map(function(d){return '<li class="ep"><img src="'+img(d)+'" alt="" width="480" height="640" loading="lazy"><div class="b"><span class="kw">關鍵字「'+esc(d.kw)+'」</span><strong>'+esc(d.t)+'</strong><p>'+esc(d.zh)+'<br>'+esc(d.where)+'</p><a class="btn go" href="'+esc(d.url)+'"'+out+'>看文件</a><a class="btn ghost" href="'+esc(d.reel||IG)+'"'+out+'>看影片</a></div></li>'});
+var b=soon.slice(open.length?0:3,(open.length?0:3)+4).map(function(d){return '<li class="ep"><img src="'+img(d)+'" alt="" width="480" height="640" loading="lazy"><div class="b"><span class="kw">'+day(d.at)+' 下午 5 點</span><strong>'+esc(d.t)+'</strong><a class="btn ghost" href="'+IG+'"'+out+'>追蹤，當天看</a></div></li>'});
+$("all-h").textContent=open.length?"全部影片和文件":"接下來要講的"; $("all-s").textContent=open.length?"看過哪支，文件就在那支下面。英文看不懂沒關係，我翻成白話了。":"都是真的發生過的事，發片當天文件會放上來。";
+$("grid").innerHTML=a.concat(b).join("");
+var ua=navigator.userAgent||"";
+if(/Android/i.test(ua))[].forEach.call(document.querySelectorAll("[data-line]"),function(x){x.href="intent://"+x.getAttribute("data-line")+"#Intent;scheme=line;package=jp.naver.line.android;S.browser_fallback_url="+encodeURIComponent(x.href)+";end";x.removeAttribute("target")});
+if(/Instagram|FBAN|FBAV|FB_IAB/i.test(ua))$("inapp").hidden=false;
+[].forEach.call(document.querySelectorAll("[data-copy]"),function(x){x.onclick=function(){var v=x.getAttribute("data-copy"),ok=function(){var o=$("toast");o.classList.add("on");setTimeout(function(){o.classList.remove("on")},1500)};
+ var old=function(){var i=document.createElement("textarea");i.value=v;document.body.appendChild(i);i.select();try{document.execCommand("copy");ok()}catch(e){}i.remove()};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(v).then(ok,old);else old()}});
+})();
+</script>
+</body>
+</html>
