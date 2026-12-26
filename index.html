@@ -11,10 +11,10 @@
 <meta property="og:url" content="https://konhagaga.github.io/">
 <meta property="og:title" content="包子｜1 分鐘看懂一件錢的大事">
 <meta property="og:description" content="川普、黃仁勳、華爾街真的發生過的事，每一件都附原始文件和白話。">
-<meta property="og:image" content="https://konhagaga.github.io/assets/og.jpg?v=12261625">
+<meta property="og:image" content="https://konhagaga.github.io/assets/og.jpg?v=12261636">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/avatar.webp?v=12261625" type="image/webp">
-<link rel="apple-touch-icon" href="assets/avatar.webp?v=12261625">
+<link rel="icon" href="assets/avatar.webp?v=12261636" type="image/webp">
+<link rel="apple-touch-icon" href="assets/avatar.webp?v=12261636">
 <style>
 /* 12-26：照玉米官網的框架（首屏講清楚給什麼 → 剛看完影片 → 加 LINE 領兩份 → 全部影片 → 連結打不開），換成包子的紅黑。
    使用者退掉塗黑版：「感覺是來解謎的 … 點進來不知道要幹嘛」「我們還是要轉化」→ 不塗黑、不倒數，每一區只叫人做一件事。
@@ -33,7 +33,8 @@ img{display:block;max-width:100%}button{font:inherit;color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
 
 .hero{position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:80svh;min-height:640px;max-height:860px;overflow:hidden;isolation:isolate}
-.hero .who{position:absolute;z-index:-2;top:0;left:50%;width:max(112vw,436px);max-width:none;height:auto;transform:translateX(-50.5%)}
+.hero .who{position:absolute;z-index:-2;top:0;left:50%;width:max(112vw,436px);aspect-ratio:1;transform:translateX(-50.5%)}
+.hero .who img{position:absolute;inset:0;width:100%;height:100%}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,2,3,.45) 0,transparent 14%,transparent 36%,rgba(10,2,3,.82) 55%,var(--bg) 66%)}
 .top{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:10px;padding:max(14px,env(safe-area-inset-top)) 16px 0;font-size:14px}
 .top img{width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,90,95,.8)}
@@ -69,6 +70,10 @@ h2{font-size:clamp(24px,6.2vw,34px);line-height:1.28;font-weight:800;text-wrap:b
 .row{display:flex;align-items:center;gap:12px;padding:10px;border-radius:14px;background:var(--card)}
 .row img{width:64px;height:86px;object-fit:cover;object-position:50% 40%;border-radius:8px;flex:none}
 .row div{flex:1;min-width:0}
+/* 液態金屬點綴（_build/liquid.html 用顯示卡算的，紅光版）：首屏走勢箭頭在她頭後面、文件區迴紋針、求助區鐵鍊扣。只有這三個，不會動 */
+.orn{position:absolute;height:auto;max-width:none;pointer-events:none;-webkit-user-select:none;user-select:none}
+#all{position:relative}#all .orn{right:4px;top:-6px;width:74px;transform:rotate(14deg)}#all h2,#all .sub{padding-right:96px}
+.help{position:relative}.help .orn{right:-6px;top:-46px;width:142px}
 .kw{display:inline-block;font-size:13px;line-height:1.6;font-weight:700;color:var(--hot)}
 .row strong{display:block;font-size:16px;line-height:1.4}
 .row .btn{flex:none}
@@ -103,11 +108,12 @@ h2{font-size:clamp(24px,6.2vw,34px);line-height:1.28;font-weight:800;text-wrap:b
 .help ol{padding-left:22px;display:grid;gap:6px;margin:10px 0 14px}
 .help code{display:block;padding:10px 12px;border-radius:10px;background:#0a0203;font:13px/1.5 ui-monospace,Consolas,monospace;word-break:break-all;user-select:all;margin-bottom:10px}
 .help .btn{width:100%}
+.warn{margin-top:18px;padding-top:18px;border-top:1px solid #4a171c;color:#e6cfca;font-size:14px;line-height:1.7}.warn b{display:block;color:#fff;font-size:15px}
 footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;line-height:1.7;color:#b99d9a}
 .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);opacity:0;pointer-events:none;padding:10px 18px;border-radius:999px;background:#fff;color:#111;font-weight:800;font-size:14px;transition:opacity .25s,transform .25s;z-index:9}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media(max-width:350px){h1{font-size:60px}.oa b{font-size:18px}.tagline{font-size:20px}}
-@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr);gap:18px}.rows{grid-template-columns:repeat(3,1fr)}.row{align-items:stretch;flex-wrap:wrap}.row .btn{width:100%}}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr);gap:18px}.grid>li:nth-child(4):last-child{display:none}.rows{grid-template-columns:repeat(3,1fr)}.row{align-items:stretch;flex-wrap:wrap}.row .btn{width:100%}}
 @media(min-width:900px){
  .hero{height:min(92vh,800px);justify-content:center;max-height:none}
  .hero .who{left:auto;right:max(0px,calc(50% - 620px));width:auto;height:100%;transform:none}
@@ -116,7 +122,7 @@ footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;li
  h1{font-size:132px}.cap{padding-bottom:14px;font-size:14px}.tagline{font-size:30px}.promise{font-size:17px}
  .top{max-width:1080px;margin:0 auto;padding:26px 18px 0}
  .lineb{padding:52px 48px 40px}.lineb .fig{width:470px;right:0;top:auto;bottom:0}.lineb .sub{margin-bottom:26px;max-width:none;min-height:0}.lineb>*:not(.fig){max-width:560px}
- .help{max-width:640px}section{padding-top:84px}
+ #all .orn{width:104px;right:24px;top:-26px}.help{max-width:640px}.help .orn{width:210px;right:-70px;top:-70px}section{padding-top:84px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -126,8 +132,8 @@ footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;li
 <body>
 <div class="inapp" id="inapp" hidden>在 IG 裡點連結沒反應？按右上角「⋯」用瀏覽器開。<a href="#help">怎麼做</a></div>
 <header class="hero">
- <img class="who" src="assets/baozi.webp?v=12261625" alt="包子" width="1254" height="1254" fetchpriority="high">
- <div class="top"><img src="assets/avatar.webp?v=12261625" width="36" height="36" alt=""><span>@bun0x444</span></div>
+ <div class="who"><img src="assets/baozi.webp?v=12261636" alt="包子" width="1254" height="1254" fetchpriority="high"><img class="ly" src="assets/m-fall.webp?v=12261636" alt="" width="1000" height="1000"><img class="ly" src="assets/fig-top.webp?v=12261636" alt="" width="1000" height="1000"></div>
+ <div class="top"><img src="assets/avatar.webp?v=12261636" width="36" height="36" alt=""><span>@bun0x444</span></div>
  <div class="htxt">
   <div class="h1row"><h1>包子</h1><p class="cap">華爾街黑歷史<br>每天下午 5 點</p></div>
   <p class="tagline">1 分鐘看懂一件錢的大事</p>
@@ -151,7 +157,7 @@ footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;li
 </section>
 
 <section class="lineb" id="line" aria-labelledby="line-h">
- <img class="fig" src="assets/fig.webp?v=12261625" alt="" width="560" height="553" loading="lazy">
+ <img class="fig" src="assets/fig.webp?v=12261636" alt="" width="560" height="553" loading="lazy">
  <h2 id="line-h">加 LINE<br>免費領</h2>
  <p class="sub">想自己看盤，從這兩份開始。</p>
  <div class="tiers">
@@ -165,6 +171,7 @@ footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;li
 </section>
 
 <section id="all" aria-labelledby="all-h">
+ <img class="orn" src="assets/m-clip.webp?v=12261636" alt="" width="420" height="827" loading="lazy">
  <h2 id="all-h"></h2><p class="sub" id="all-s"></p>
  <ul class="grid" id="grid"></ul>
   <a class="oa" style="margin-top:22px" href="https://line.me/R/ti/p/@662vkzls" target="_blank" rel="noopener" data-line="ti/p/@662vkzls">
@@ -174,13 +181,14 @@ footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;li
 </section>
 
 <section id="help" aria-labelledby="help-h">
- <div class="help"><h2 id="help-h">連結打不開？</h2>
+ <div class="help"><img class="orn" src="assets/m-link.webp?v=12261636" alt="" width="560" height="400" loading="lazy"><h2 id="help-h">連結打不開？</h2>
  <ol><li>在 IG 裡打開這頁時，點右上角的 <b>⋯</b></li><li>選<b>「在外部瀏覽器開啟」</b></li><li>還是不行，複製下面的網址，貼到 Safari 或 Chrome</li></ol>
  <code>https://konhagaga.github.io/</code><button class="btn go" type="button" data-copy="https://konhagaga.github.io/">複製這一頁的網址</button></div>
 </section>
 </main>
-<footer><p>只講發生過的事，不是投資建議。影片旁白為 AI 配音，人物的聲音是公開的原音。</p>
-<p>文件是政府、公司自己公開的原件，和當年的報紙，2026 年 12 月 26 日打開確認過。照片來源：白宮、美國參議院、美國國會圖書館（Carol M. Highsmith）、美國國家檔案館、維基共享資源（玄史生，CC0；李佛摩，約 1923 年）；只調了顏色和裁切，路人的臉有遮。</p></footer>
+<footer><p>影片旁白為 AI 配音，人物的聲音是公開的原音。</p>
+<p>文件是政府、公司自己公開的原件，和當年的報紙，2026 年 12 月 26 日打開確認過。照片來源：白宮、美國參議院、美國國會圖書館（Carol M. Highsmith）、美國國家檔案館、維基共享資源（玄史生，CC0；李佛摩，約 1923 年）；只調了顏色和裁切，路人的臉有遮。</p>
+<p class="warn"><b>投資警語</b>這裡只講發生過的事，內容是資訊分享和教學，不是投資建議，也不是叫你買或賣。過往績效不代表未來表現。投資有風險，可能會虧損，買賣前請自己評估，並自行負責。數字以各文件標示的日期為準，之後可能會變。</p></footer>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite">已複製</div>
 <script>
@@ -191,7 +199,7 @@ var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&
 var day=function(a){var d=new Date(Date.parse(a)+288e5);return (d.getUTCMonth()+1)+"/"+d.getUTCDate()};
 var IG="https://www.instagram.com/bun0x444/", out=' target="_blank" rel="noopener"';
 var open=DATA.filter(function(d){return Date.parse(d.at)<=t}).reverse(), soon=DATA.filter(function(d){return Date.parse(d.at)>t});
-var img=function(d){return "assets/c"+("0"+d.n).slice(-2)+".webp?v=12261625"};
+var img=function(d){return "assets/c"+("0"+d.n).slice(-2)+".webp?v=12261636"};
 if(open.length){
  $("new-h").textContent="剛看完影片？文件在這"; $("new-s").textContent="最新的 "+Math.min(3,open.length)+" 支，按「看文件」就會打開原件。";
  $("newest").innerHTML=open.slice(0,3).map(function(d){return '<li class="row"><img src="'+img(d)+'" alt="" width="64" height="86"><div><span class="kw">'+esc(d.kw)+'</span><strong>'+esc(d.t)+'</strong></div><a class="btn go" href="'+esc(d.url)+'"'+out+'>看文件</a></li>'}).join("");
