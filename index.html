@@ -11,10 +11,10 @@
 <meta property="og:url" content="https://konhagaga.github.io/">
 <meta property="og:title" content="包子｜1 分鐘看懂一件錢的大事">
 <meta property="og:description" content="川普、黃仁勳、華爾街真的發生過的事，每一件都附原始文件和白話。">
-<meta property="og:image" content="https://konhagaga.github.io/assets/og.jpg?v=12261636">
+<meta property="og:image" content="https://konhagaga.github.io/assets/og.jpg?v=12261702">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/avatar.webp?v=12261636" type="image/webp">
-<link rel="apple-touch-icon" href="assets/avatar.webp?v=12261636">
+<link rel="icon" href="assets/avatar.webp?v=12261702" type="image/webp">
+<link rel="apple-touch-icon" href="assets/avatar.webp?v=12261702">
 <style>
 /* 12-26：照玉米官網的框架（首屏講清楚給什麼 → 剛看完影片 → 加 LINE 領兩份 → 全部影片 → 連結打不開），換成包子的紅黑。
    使用者退掉塗黑版：「感覺是來解謎的 … 點進來不知道要幹嘛」「我們還是要轉化」→ 不塗黑、不倒數，每一區只叫人做一件事。
@@ -34,7 +34,8 @@ img{display:block;max-width:100%}button{font:inherit;color:inherit}
 
 .hero{position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:80svh;min-height:640px;max-height:860px;overflow:hidden;isolation:isolate}
 .hero .who{position:absolute;z-index:-2;top:0;left:50%;width:max(112vw,436px);aspect-ratio:1;transform:translateX(-50.5%)}
-.hero .who img{position:absolute;inset:0;width:100%;height:100%}
+.hero .who img,.hero .who video{position:absolute;inset:0;width:100%;height:100%}
+.hero .who video{opacity:0;transition:opacity .5s}.hero .who video.on{opacity:1}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,2,3,.45) 0,transparent 14%,transparent 36%,rgba(10,2,3,.82) 55%,var(--bg) 66%)}
 .top{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:10px;padding:max(14px,env(safe-area-inset-top)) 16px 0;font-size:14px}
 .top img{width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,90,95,.8)}
@@ -70,7 +71,7 @@ h2{font-size:clamp(24px,6.2vw,34px);line-height:1.28;font-weight:800;text-wrap:b
 .row{display:flex;align-items:center;gap:12px;padding:10px;border-radius:14px;background:var(--card)}
 .row img{width:64px;height:86px;object-fit:cover;object-position:50% 40%;border-radius:8px;flex:none}
 .row div{flex:1;min-width:0}
-/* 液態金屬點綴（_build/liquid.html 用顯示卡算的，紅光版）：首屏走勢箭頭在她頭後面、文件區迴紋針、求助區鐵鍊扣。只有這三個，不會動 */
+/* 液態金屬點綴（_build/liquid.html 用顯示卡算的，紅光版）：首屏是會流動的金屬絲（6 秒循環，照片和她已合進同一支影片）；文件區迴紋針、求助區鐵鍊扣不會動 */
 .orn{position:absolute;height:auto;max-width:none;pointer-events:none;-webkit-user-select:none;user-select:none}
 #all{position:relative}#all .orn{right:4px;top:-6px;width:74px;transform:rotate(14deg)}#all h2,#all .sub{padding-right:96px}
 .help{position:relative}.help .orn{right:-6px;top:-46px;width:142px}
@@ -116,7 +117,7 @@ footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;li
 @media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr);gap:18px}.grid>li:nth-child(4):last-child{display:none}.rows{grid-template-columns:repeat(3,1fr)}.row{align-items:stretch;flex-wrap:wrap}.row .btn{width:100%}}
 @media(min-width:900px){
  .hero{height:min(92vh,800px);justify-content:center;max-height:none}
- .hero .who{left:auto;right:max(0px,calc(50% - 620px));width:auto;height:100%;transform:none}
+ .hero .who{left:auto;right:max(0px,calc(50% - 620px));width:auto;height:100%;transform:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
  .hero::after{background:linear-gradient(90deg,var(--bg) calc(100% - max(0px,50% - 620px) - min(92vh,800px)),transparent calc(100% - max(0px,50% - 620px) - min(56vh,480px))),linear-gradient(180deg,transparent 74%,var(--bg) 99%)}
  .htxt{width:100%;max-width:1080px;margin:0 auto}.htxt>*{max-width:480px}
  h1{font-size:132px}.cap{padding-bottom:14px;font-size:14px}.tagline{font-size:30px}.promise{font-size:17px}
@@ -132,8 +133,8 @@ footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;li
 <body>
 <div class="inapp" id="inapp" hidden>在 IG 裡點連結沒反應？按右上角「⋯」用瀏覽器開。<a href="#help">怎麼做</a></div>
 <header class="hero">
- <div class="who"><img src="assets/baozi.webp?v=12261636" alt="包子" width="1254" height="1254" fetchpriority="high"><img class="ly" src="assets/m-fall.webp?v=12261636" alt="" width="1000" height="1000"><img class="ly" src="assets/fig-top.webp?v=12261636" alt="" width="1000" height="1000"></div>
- <div class="top"><img src="assets/avatar.webp?v=12261636" width="36" height="36" alt=""><span>@bun0x444</span></div>
+ <div class="who"><img src="assets/hero.webp?v=12261702" alt="包子" width="1254" height="1254" fetchpriority="high"><video id="hv" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true"></video></div>
+ <div class="top"><img src="assets/avatar.webp?v=12261702" width="36" height="36" alt=""><span>@bun0x444</span></div>
  <div class="htxt">
   <div class="h1row"><h1>包子</h1><p class="cap">華爾街黑歷史<br>每天下午 5 點</p></div>
   <p class="tagline">1 分鐘看懂一件錢的大事</p>
@@ -157,7 +158,7 @@ footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;li
 </section>
 
 <section class="lineb" id="line" aria-labelledby="line-h">
- <img class="fig" src="assets/fig.webp?v=12261636" alt="" width="560" height="553" loading="lazy">
+ <img class="fig" src="assets/fig.webp?v=12261702" alt="" width="560" height="553" loading="lazy">
  <h2 id="line-h">加 LINE<br>免費領</h2>
  <p class="sub">想自己看盤，從這兩份開始。</p>
  <div class="tiers">
@@ -171,7 +172,7 @@ footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;li
 </section>
 
 <section id="all" aria-labelledby="all-h">
- <img class="orn" src="assets/m-clip.webp?v=12261636" alt="" width="420" height="827" loading="lazy">
+ <img class="orn" src="assets/m-clip.webp?v=12261702" alt="" width="420" height="827" loading="lazy">
  <h2 id="all-h"></h2><p class="sub" id="all-s"></p>
  <ul class="grid" id="grid"></ul>
   <a class="oa" style="margin-top:22px" href="https://line.me/R/ti/p/@662vkzls" target="_blank" rel="noopener" data-line="ti/p/@662vkzls">
@@ -181,7 +182,7 @@ footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;li
 </section>
 
 <section id="help" aria-labelledby="help-h">
- <div class="help"><img class="orn" src="assets/m-link.webp?v=12261636" alt="" width="560" height="400" loading="lazy"><h2 id="help-h">連結打不開？</h2>
+ <div class="help"><img class="orn" src="assets/m-link.webp?v=12261702" alt="" width="560" height="400" loading="lazy"><h2 id="help-h">連結打不開？</h2>
  <ol><li>在 IG 裡打開這頁時，點右上角的 <b>⋯</b></li><li>選<b>「在外部瀏覽器開啟」</b></li><li>還是不行，複製下面的網址，貼到 Safari 或 Chrome</li></ol>
  <code>https://konhagaga.github.io/</code><button class="btn go" type="button" data-copy="https://konhagaga.github.io/">複製這一頁的網址</button></div>
 </section>
@@ -199,7 +200,7 @@ var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&
 var day=function(a){var d=new Date(Date.parse(a)+288e5);return (d.getUTCMonth()+1)+"/"+d.getUTCDate()};
 var IG="https://www.instagram.com/bun0x444/", out=' target="_blank" rel="noopener"';
 var open=DATA.filter(function(d){return Date.parse(d.at)<=t}).reverse(), soon=DATA.filter(function(d){return Date.parse(d.at)>t});
-var img=function(d){return "assets/c"+("0"+d.n).slice(-2)+".webp?v=12261636"};
+var img=function(d){return "assets/c"+("0"+d.n).slice(-2)+".webp?v=12261702"};
 if(open.length){
  $("new-h").textContent="剛看完影片？文件在這"; $("new-s").textContent="最新的 "+Math.min(3,open.length)+" 支，按「看文件」就會打開原件。";
  $("newest").innerHTML=open.slice(0,3).map(function(d){return '<li class="row"><img src="'+img(d)+'" alt="" width="64" height="86"><div><span class="kw">'+esc(d.kw)+'</span><strong>'+esc(d.t)+'</strong></div><a class="btn go" href="'+esc(d.url)+'"'+out+'>看文件</a></li>'}).join("");
@@ -211,6 +212,14 @@ var a=open.map(function(d){return '<li class="ep"><img src="'+img(d)+'" alt="" w
 var b=soon.slice(open.length?0:3,(open.length?0:3)+4).map(function(d){return '<li class="ep"><img src="'+img(d)+'" alt="" width="480" height="640" loading="lazy"><div class="b"><span class="kw">'+day(d.at)+' 下午 5 點</span><strong>'+esc(d.t)+'</strong><a class="btn ghost" href="'+IG+'"'+out+'>追蹤，當天看</a></div></li>'});
 $("all-h").textContent=open.length?"全部影片和文件":"接下來要講的"; $("all-s").textContent=open.length?"看過哪支，文件就在那支下面。英文看不懂沒關係，我翻成白話了。":"都是真的發生過的事，發片當天文件會放上來。";
 $("grid").innerHTML=a.concat(b).join("");
+/* 首屏影片：底下先有同一格的靜態圖，能播才淡入；捲走就停；手機開「減少動態」就不播 */
+var v=$("hv"),seen=true;
+if(v&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)){
+ var play=function(){if(!seen||document.hidden)return;var p=v.play();if(p&&p.catch)p.catch(function(){})};
+ v.muted=true;v.setAttribute("muted","");v.src="assets/hero.mp4?v=12261702";v.addEventListener("playing",function(){v.classList.add("on")});v.load();play();
+ if(window.IntersectionObserver)new IntersectionObserver(function(e){seen=e[0].isIntersecting;if(seen)play();else v.pause()}).observe(v);
+ document.addEventListener("visibilitychange",play);["touchstart","click"].forEach(function(k){document.addEventListener(k,play,{once:true,passive:true})});
+}
 var ua=navigator.userAgent||"";
 if(/Android/i.test(ua))[].forEach.call(document.querySelectorAll("[data-line]"),function(x){x.href="intent://"+x.getAttribute("data-line")+"#Intent;scheme=line;package=jp.naver.line.android;S.browser_fallback_url="+encodeURIComponent(x.href)+";end";x.removeAttribute("target")});
 if(/Instagram|FBAN|FBAV|FB_IAB/i.test(ua))$("inapp").hidden=false;
